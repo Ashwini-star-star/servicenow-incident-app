@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="c9f8418347cc8b1093e197da116d43df" extends="incident" label="Test Table" max_length="40" name="x_703479_testappto_test_table" type="collection"/>
+</database>
